@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: tessera-hello-agent
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python agent.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: HOST
+        value: "0.0.0.0"
+      # Set this in the Render dashboard (secret): a base64 ed25519 seed so the
+      # agent keeps the SAME principal_id across restarts/redeploys.
+      - key: TREESSERA_AGENT_SEED
+        sync: false
+      # Render injects PORT automatically; the agent reads it.
