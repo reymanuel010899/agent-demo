@@ -49,3 +49,4 @@ too. Set `TREESSERA_AGENT_SEED` and (if the host doesn't inject it) `PORT`.
 | `TREESSERA_AGENT_SEED` | base64 ed25519 seed → stable identity. **Set this.** |
 | `PORT` | Port to bind. Most hosts inject it. Default `8200`. |
 | `HOST` | Interface. Use `0.0.0.0` when deployed. Default `127.0.0.1`. |
+# agent-demo
